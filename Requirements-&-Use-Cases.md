@@ -23,6 +23,6 @@
 
 **Relationship Refinement**
 
-Relationship: Visualize Budget "includes" Analyze Spending Patterns.
+* Relationship: Visualize Budget "includes" Analyze Spending Patterns.
 
-Rationale: The Visual Dashboard cannot generate charts until the Analytical Backend performs the analysis. This ensures the visuals accurately represent the processed data.
+* Rationale: The Visual Dashboard cannot generate charts until the Analytical Backend performs the analysis. This ensures the visuals accurately represent the processed data.
