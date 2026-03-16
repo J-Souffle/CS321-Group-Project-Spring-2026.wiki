@@ -1,5 +1,5 @@
 **Product Vision**
-Be in control of your money without the massive time commitment. Transitioning to college life means balancing classes, jobs, and other sudden inconveniences. Our system acts as a personalized financial strategist designed specifically for the student lifestyle. By transforming raw numbers into intuitive visual plans, we bridge the gap between "having a budget" and "having a life."
+Be in control of your money without the massive time commitment. Transitioning to college life means balancing classes, jobs, and other sudden inconveniences. Our system acts as a personalized financial strategist designed specifically for the student lifestyle.
 
 **System Modeling: Core Elements**
 
