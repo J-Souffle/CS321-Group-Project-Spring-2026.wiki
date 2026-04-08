@@ -19,23 +19,43 @@ We had two weeks to complete this first sprint. Our chosen feature to complete o
 
 ## Week 2:
 
-4. **TA recap.** We met up with our TA to make sure we were on the right track.
+1. **TA recap.** We met up with our TA to make sure we were on the right track.
 
 **Members involved:** Vianey, Ishita, Taisuke, Josh
 
-5. **UCD revision.** We needed a new use case diagram. Ishita volunteered to design it based on our group discussion.
+2. **UCD revision.** We needed a new use case diagram. Ishita volunteered to design it based on our group discussion.
 
 **Members involved:** Ishita
 
-6. **Our last mockup.** We decided to scrap 1 of the 4 pages due to time constraints. We made a new team to focus on our 3rd and final page mockup that will be used in our final web application.
+3. **Our last mockup.** We decided to scrap 1 of the 4 pages due to time constraints. We made a new team to focus on our 3rd and final page mockup that will be used in our final web application.
 
 **Members involved:** Taisuke, Jean
 
-7. **Documenting deliverable progress.** There are certain things we needed to document for our class. This included proper discussions of our plans, timeline, challenges, and use cases. The new team leader, Jean, led discussions with the group to make sure we all understood what we needed for the final deliverable.
+4. **Documenting deliverable progress.** There are certain things we needed to document for our class. This included proper discussions of our plans, timeline, challenges, and use cases. The new team leader, Jean, led discussions with the group to make sure we all understood what we needed for the final deliverable.
 
 **Members involved:** Jean
 
 # Sprint 02 Timeline
+We're still working on the **Track Savings Goals** feature, but this time we decided to take a more direct approach to our schedule. Our focus now is to make our web application interactive for the user.
+
+## Groups
+Group 1: Vianey, Ishita. In charge of the backend.
+Group 2: Josh, Taisuke. In charge of fixing interactive elements.
+Group 3: Jean. Split off to work in both groups and focus on who needs help.
+
+## Week 1:
+**Sunday, April 12th** - Meet and discuss the next week’s plan. Each group creates a list of elements that need to be made interactable for each screen. Two people will be assigned to create the app backend for our user data.
+
+**Monday, April 13th** - Lists of elements that need interaction are due.
+
+**Friday, April 17th **- Broken links, navigation, etc should be finished. Progress report on the backend is due.
+
+## Week 2:
+**Sunday, April 19th** - Discuss needs for the deliverable document and wiki. The group assigned to setting up the backend will stay the same. The other groups will begin using React to display data from the backend.
+
+**Wednesday, April 22nd** - The group leader and two other members will meet to make final project commits.
+
+**Thursday, April 23rd** - Finish deliverable document. Project is due.
 
 ## Implementation Summary
 We used a React library called Material UI to create hard-coded mockups of our feature, a savings goal tracker.
