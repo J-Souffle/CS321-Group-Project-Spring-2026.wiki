@@ -59,5 +59,5 @@ Group 3: Jean. Split off to work in both groups and focus on who needs help.
 
 **Thursday, April 23rd** - Finish deliverable document. Project is due.
 
-## Implementation Summary
+# Implementation Summary
 We used a React library called Material UI to create hard-coded mockups of our feature, a savings goal tracker.
