@@ -1,4 +1,5 @@
 **Use Case Diagram**
+
 Old diagram:
 <img width="974" height="646" alt="image" src="https://github.com/user-attachments/assets/b3be4601-48c4-4a92-af0b-39d83de4f8af" />
 New Diagram: 
