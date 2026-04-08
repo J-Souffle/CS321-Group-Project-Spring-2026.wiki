@@ -2,6 +2,8 @@ We're making a financial literacy app focused on helping college students plan a
 
 # Sprint 01 Timeline
 
+**New team leader:** Jean
+
 We had two weeks to complete this first sprint. Our chosen feature to complete over the semester was **Track Savings Goals ([Issue #3](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/3)).** Here are the tasks we focused on:
 
 ## Week 1:
