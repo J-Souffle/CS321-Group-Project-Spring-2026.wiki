@@ -50,7 +50,7 @@ Group 3: Jean. Split off to work in both groups and focus on who needs help.
 
 **Monday, April 13th** - Lists of elements that need interaction are due.
 
-**Friday, April 17th **- Broken links, navigation, etc should be finished. Progress report on the backend is due.
+**Friday, April 17th** - Broken links, navigation, etc should be finished. Progress report on the backend is due.
 
 ## Week 2:
 **Sunday, April 19th** - Discuss needs for the deliverable document and wiki. The group assigned to setting up the backend will stay the same. The other groups will begin using React to display data from the backend.
