@@ -40,7 +40,9 @@ We're still working on the **Track Savings Goals** feature, but this time we dec
 
 ## Groups
 Group 1: Vianey, Ishita. In charge of the backend.
+
 Group 2: Josh, Taisuke. In charge of fixing interactive elements.
+
 Group 3: Jean. Split off to work in both groups and focus on who needs help.
 
 ## Week 1:
