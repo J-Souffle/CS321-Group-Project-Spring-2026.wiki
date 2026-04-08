@@ -17,6 +17,8 @@ We had two weeks to complete this first sprint. Our chosen feature to complete o
 
 **Members involved:** Vianey, Josh
 
+## Week 2:
+
 4. **TA recap.** We met up with our TA to make sure we were on the right track.
 
 **Members involved:** Vianey, Ishita, Taisuke, Josh
@@ -32,6 +34,8 @@ We had two weeks to complete this first sprint. Our chosen feature to complete o
 7. **Documenting deliverable progress.** There are certain things we needed to document for our class. This included proper discussions of our plans, timeline, challenges, and use cases. The new team leader, Jean, led discussions with the group to make sure we all understood what we needed for the final deliverable.
 
 **Members involved:** Jean
+
+# Sprint 02 Timeline
 
 ## Implementation Summary
 We used a React library called Material UI to create hard-coded mockups of our feature, a savings goal tracker.
