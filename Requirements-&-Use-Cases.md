@@ -1,6 +1,5 @@
 **Use Case Diagram**
-<img width="798" height="526" alt="image" src="https://github.com/user-attachments/assets/8074298e-c425-465d-b576-0e8140bd5109" />
-
+<img width="872" height="528" alt="image" src="https://github.com/user-attachments/assets/0c9f060b-9be5-4fe2-a39b-790c7e780bb3" />
 The system includes a relationship between Visualize Budget and Analyze Spending Patterns because the visual dashboard cannot give accurate spending data until the analytical backend performs a comparative analysis.
 
 **Actors**
