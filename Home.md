@@ -58,11 +58,11 @@ We also need to improve our communication. From this point on, the group leader 
 We're still working on the **Track Savings Goals** feature, but this time we decided to take a more direct approach to our schedule. Our focus now is to make our web application interactive for the user.
 
 ### Groups
-Group 1: Vianey, Ishita. In charge of the backend.
+**Group 1:** Vianey, Ishita. In charge of the backend.
 
-Group 2: Josh, Taisuke. In charge of fixing interactive elements.
+**Group 2:** Josh, Taisuke. In charge of fixing interactive elements.
 
-Group 3: Jean. Split off to work in both groups and focus on who needs help.
+**Group 3:** Jean. Split off to work in both groups and focus on who needs help.
 
 ### Week 1:
 **Sunday, April 12th** - Meet and discuss the next week’s plan. Each group creates a list of elements that need to be made interactable for each screen. Two people will be assigned to create the app backend for our user data.
