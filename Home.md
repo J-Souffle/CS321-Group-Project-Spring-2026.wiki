@@ -36,23 +36,42 @@ We had two weeks to complete this first sprint. Our chosen feature to complete o
 **Members involved:** Jean
 
 # Sprint 02 Timeline
+
+## Planning
+We discussed our plan as a team during our last meeting. We were able to make two lists: a list of necessary tasks and a list of personal improvements to encourage by the next sprint. Based on this list, we have made a rough timeline.
+
+### Necessary Tasks
+* We need to remove all hard-coded elements and make the system interactive. This means:
+* Ensuring links are functioning
+* Ensuring navigation between pages
+* Making data dynamic (e.g., real user savings goals will be displayed based on user data)
+* Setting up a basic backend
+* Using React to implement interactivity
+
+### Personal Improvements
+We want to improve our technical abilities in our chosen framework. That means we want to learn more about React; this will allow frontend interactivity for our application. We also want to learn more about GitHub to allow better collaboration between everyone. We need to make sure that everyone is completely comfortable with the IDE they are working in, whether that is a remotely-connected VS Code or the browser support provided by Codespaces. We should also be clear about how and when we will make commits to the final branch.
+
+We also need to improve our communication. From this point on, the group leader will present an itinerary of the tasks needed at each weekly meeting. The group leader will try to engage everyone and ensure they understand the tasks at hand.
+
+## Schedule
+
 We're still working on the **Track Savings Goals** feature, but this time we decided to take a more direct approach to our schedule. Our focus now is to make our web application interactive for the user.
 
-## Groups
+### Groups
 Group 1: Vianey, Ishita. In charge of the backend.
 
 Group 2: Josh, Taisuke. In charge of fixing interactive elements.
 
 Group 3: Jean. Split off to work in both groups and focus on who needs help.
 
-## Week 1:
+### Week 1:
 **Sunday, April 12th** - Meet and discuss the next week’s plan. Each group creates a list of elements that need to be made interactable for each screen. Two people will be assigned to create the app backend for our user data.
 
 **Monday, April 13th** - Lists of elements that need interaction are due.
 
 **Friday, April 17th** - Broken links, navigation, etc should be finished. Progress report on the backend is due.
 
-## Week 2:
+### Week 2:
 **Sunday, April 19th** - Discuss needs for the deliverable document and wiki. The group assigned to setting up the backend will stay the same. The other groups will begin using React to display data from the backend.
 
 **Wednesday, April 22nd** - The group leader and two other members will meet to make final project commits.
