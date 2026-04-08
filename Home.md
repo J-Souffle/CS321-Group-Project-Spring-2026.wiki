@@ -7,7 +7,7 @@ We had two weeks to complete this first sprint. Our chosen feature to complete o
 ## Week 1:
 1. **Implementation decisions.** We were tasked with building a coded framework quickly, and we needed the right tool for the job. Not many of us have web development experience, so we chose React's Material UI library based on ease of use. 
 
-**Members involved:** Everyone
+``````**Members involved:** Everyone
 
 2. **Teaching ourselves.** We loaded up on tutorials and official documentation that we could reference in our time of need. We had our most experienced member give us a live demo of coding with Material UI directly in our repo.
 
