@@ -55,14 +55,16 @@ We also need to improve our communication. From this point on, the group leader 
 
 ## Schedule
 
-We're still working on the **Track Savings Goals Track Savings Goals ([Issue #3](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/3))** feature, but this time we decided to take a more direct approach to our schedule. Our focus now is to make our web application interactive for the user.
+We're still working on the **Track Savings Goals ([Issue #3](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/3))** feature, but this time we decided to take a more direct approach to our schedule. Our focus now is to make our web application interactive for the user.
 
 ### Groups
-**Group 1:** Vianey, Ishita. In charge of the backend. Relevant issues: ([Issue #14](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/14)), ([Issue #16](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/16))
+**Group 1:** Vianey, Ishita. In charge of the backend. Relevant issues: 
+TSG - Store User Data ([Issue #14](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/14)), TSG - Dynamic Data Display ([Issue #16](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/16))
 
-**Group 2:** Josh, Taisuke. In charge of fixing interactive elements. Relevant issues: ([Issue #15](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/15)), ([Issue #16](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/16))
+**Group 2:** Josh, Taisuke. In charge of fixing interactive elements. Relevant issues: TSG - Add Interactivity ([Issue #15](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/15)), TSG - Dynamic Data Display ([Issue #16](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/16))
 
-**Group 3:** Jean. Split off to work in both groups and focus on who needs help. Relevant issues: ([Issue #14](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/14)), ([Issue #15](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/15)), ([Issue #16](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/16))
+**Group 3:** Jean. Split off to work in both groups and focus on who needs help. Relevant issues: 
+TSG - Store User Data ([Issue #14](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/14)), TSG - Add Interactivity ([Issue #15](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/15)), TSG - Dynamic Data Display ([Issue #16](https://github.com/J-Souffle/CS321-Group-Project-Spring-2026/issues/16))
 
 ### Week 1:
 **Sunday, April 12th** - Meet and discuss the next week’s plan. Each group creates a list of elements that need to be made interactable for each screen. Two people will be assigned to create the app backend for our user data.
