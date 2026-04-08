@@ -1,6 +1,6 @@
 We're making a financial literacy app focused on helping college students plan an economical present and future.
 
-## Sprint 01 Timeline
+# Sprint 01 Timeline
 
 We had two weeks to complete this first sprint. Our chosen feature to complete over the semester was **Track Savings Goals.** Here are the tasks we focused on:
 
