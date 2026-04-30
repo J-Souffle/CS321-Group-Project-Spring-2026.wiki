@@ -8,7 +8,7 @@ During the first week of sprint 2, changes to be made were discussed.  Throughou
 
 **April 15**: Improvements to navigation, styling, and logic components were completed.  Implementation of database was delayed due to trouble understanding how to connect to application. 
 
-**April 15**: Decided to use Supabase for the database.  Further pushed back deadline to complete implementation. 
+**April 18**: Decided to use Supabase for the database.  Further pushed back deadline to complete implementation. 
 
 **April 20**: Decided to split implementation responsibilities into 3 parts--Inserting, Fetching, and Updating data.  Group 1 would still be responsible for that.  Tables were added to database. 
 
