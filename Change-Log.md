@@ -1,4 +1,7 @@
 ## From Sprint 1 to Sprint 2
+For our second sprint, in terms of requirements, there were little to no changes made.  We started focusing more on removing the hard-coded elements and providing a smoother navigation between the pages made.  We also introduced a database so information added by the user may be saved and accessed continuously. In terms of Architecture and Design, we focused more on keeping with the Layered Architecture Model, as well as applying the Separations of Concerns and Single Responsibility Principle. 
+
+## Sprint 2 Change log
 During the first week of sprint 2, changes to be made were discussed.  Throughout the timeline, changes in planning were made due to time constraints and issues with understanding tools. 
 
 **April 11**: Identified and discussed the need to remove hard-coded elements and provide a smoother navigation throughout application pages. Also discussed need for a database to store and retrieve user-provided data. Also discussed need for having separate components based on if they are part of the UI, Application, or Persistence layer, adhering to the layered-software architecture. 
