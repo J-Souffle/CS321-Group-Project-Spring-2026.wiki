@@ -1,5 +1,7 @@
 For sprint 2, two groups were made to implement the remaining pertaining to the Layered Software Architecture. 
 
+# Contributions
+
 ## Group 1
 **Members**: Josh, Taisuke
 
@@ -30,7 +32,12 @@ Jean worked on allowing the user to view data saved in our database, in which it
 
 Both Jean and Ishita worked towards removing any hard coded elements and updating the Transaction page to ensure it works with their respective code implementations. 
 
-# Design Diagrams
+
+
+# Design Decisions
+We attempted to enforce the Single Responsibility and Separation of Concerns design principles. React components enable the use of simple, reusable code. As a result, we tried to create a component for each simple task our application would handle. For example, a unique component was made for adding data to the database, and is isolated in its own component file. Whenever the user would input data to our application, the component would then be called, helping keep the user interface component simple and readable. Similar principles were designed for the component responsible for retrieving data. 
+
+## Design Diagrams
 Josh provided design diagrams for the overall application flow and architecture
 
 1. Information Architecture
