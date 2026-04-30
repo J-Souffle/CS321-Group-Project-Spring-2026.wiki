@@ -96,3 +96,11 @@ During the first week of sprint 2, changes to be made were discussed.  Throughou
 **April 26**: Discussed any minor details left to implement, such as navigating to a specific page for each goal retrieved from the database. 
 
 **April 29**: Finished implementing database.  Pushed changes made to main branch. 
+
+## Technologies Used
+**React** - library
+**Material UI** - add-on library, mainly for styling and UI elements
+**Supabase** - database framework
+
+**Next.js** - full-stack framework
+**Node.js** - runtime environment
